@@ -1,0 +1,15 @@
+{
+  "signal_id": 312,
+  "topic": "NFL Week 15",
+  "market": "NFL",
+  "instrument": "DAL@MIA",
+  "claim_type": "market_distortion",
+  "claim_summary": "Spread and moneyline diverged beyond coherence thresholds without public information.",
+  "hypothesis": "Hidden injury information or syndicate-driven price pressure.",
+  "counterfactual": "No injury report and no sustained repricing within 60 minutes.",
+  "status": "resolved",
+  "confidence": 0.55,
+  "outcome": "invalidated",
+  "resolution_notes": "Market reverted to baseline within 20 minutes with no injury or weather disclosure. Signal reflected temporary liquidity imbalance, not structural distortion."
+}
+

@@ -1,0 +1,24 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local databases (NEVER commit)
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor noise
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Test / scratch files
+test_*.py

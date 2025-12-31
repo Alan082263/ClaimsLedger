@@ -1,0 +1,14 @@
+{
+  "signal_id": 427,
+  "topic": "NFL Week 17",
+  "market": "NFL",
+  "instrument": "DEN@JAX",
+  "claim_type": "market_distortion",
+  "claim_summary": "Moneyline repriced materially ahead of spread movement, breaking historical coherence.",
+  "hypothesis": "Delayed injury confirmation affecting quarterback availability.",
+  "counterfactual": "Spread fails to realign within 45 minutes or no injury information emerges.",
+  "status": "resolved",
+  "confidence": 0.72,
+  "outcome": "validated",
+  "resolution_notes": "Quarterback downgraded to doubtful 28 minutes after initial moneyline movement. Spread realigned by 1.5 points within 40 minutes, restoring market coherence."
+}
